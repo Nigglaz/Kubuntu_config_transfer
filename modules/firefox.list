@@ -1,0 +1,9 @@
+# Diese Pfade beziehen sich auf das Firefox-Profil.
+# Absichtlich ausgeschlossen: Cookies, Passwörter, Verlauf, Lesezeichen und Sitzungen.
+prefs.js
+user.js
+extensions
+extensions.json
+addonStartup.json.lz4
+search.json.mozlz4
+chrome

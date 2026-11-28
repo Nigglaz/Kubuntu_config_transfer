@@ -1,0 +1,6 @@
+# Plasma-Layout, KWin-Fensterverhalten und globale Tastenkürzel
+.config/kglobalshortcutsrc
+.config/kwinrc
+.config/kwinrulesrc
+.config/plasma-org.kde.plasma.desktop-appletsrc
+.config/plasmashellrc

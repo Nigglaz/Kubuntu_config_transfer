@@ -1,0 +1,7 @@
+# Dolphin-Konfiguration und Ansichten
+.config/dolphinrc
+.config/dolphin
+.local/share/dolphin
+# Anpassungen der Dolphin-Werkzeugleiste (KDE XMLGUI)
+.local/share/kxmlgui5/dolphin/dolphinui.rc
+.local/share/kxmlgui6/dolphin/dolphinui.rc
